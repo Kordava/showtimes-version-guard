@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "showtimes-version-guard"
+description = "Keep a showtime snapshot safe from delayed or conflicting imports"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+showtimes-version-guard = "showtimes_version_guard:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["showtimes_version_guard"]
